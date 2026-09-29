@@ -314,7 +314,6 @@ function paperLinks(paper) {
   if (paper.doi) {
     links.push(`<a class="tag" href="https://doi.org/${escapeAttribute(paper.doi)}">DOI</a>`);
   }
-  links.push(`<span class="tag">${escapeHTML(paper.citations)} citations</span>`);
   return links.join("");
 }
 
