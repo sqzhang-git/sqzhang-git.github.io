@@ -96,7 +96,7 @@ nav a:hover {
   top: clamp(108px, 14vw, 150px);
   right: clamp(22px, 5vw, 76px);
   z-index: 1;
-  width: clamp(150px, 16vw, 230px);
+  width: clamp(172px, 20vw, 276px);
   aspect-ratio: 1;
   margin: 0;
   overflow: hidden;
@@ -110,7 +110,7 @@ nav a:hover {
   height: 100%;
   display: block;
   object-fit: cover;
-  object-position: 52% 16%;
+  object-position: center;
 }
 
 .eyebrow {
@@ -435,7 +435,6 @@ dd {
   .profile-portrait {
     top: 104px;
     right: 24px;
-    width: 156px;
   }
 }
 
@@ -457,6 +456,21 @@ dd {
   }
 }
 
+@media (max-width: 850px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profile-portrait {
+    position: static;
+    order: -1;
+    align-self: center;
+    width: 184px;
+    margin: 0 0 24px;
+  }
+}
+
 @media (max-width: 700px) {
   .site-header {
     position: sticky;
@@ -473,20 +487,12 @@ dd {
 
   .hero {
     min-height: auto;
-    padding: 70px 20px 36px;
+    padding: 28px 20px 36px;
   }
 
   .hero-media {
     background-image: linear-gradient(180deg, rgba(247, 244, 237, 0.98) 0%, rgba(247, 244, 237, 0.88) 58%, rgba(247, 244, 237, 0.42) 100%), url("assets/geometry-hero.png");
     background-position: 62% center;
-  }
-
-  .profile-portrait {
-    position: relative;
-    top: auto;
-    right: auto;
-    width: 148px;
-    margin: 28px 0 0;
   }
 
   .trillo-button {
