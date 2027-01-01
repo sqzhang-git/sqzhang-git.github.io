@@ -1,5 +1,18 @@
 const papers = [
   {
+    "title": "Residues on Permanent Pinches: Examples and Applications",
+    "authors": [
+      "Vergu, Cristian",
+      "Shun-Qing Zhang"
+    ],
+    "year": 2026,
+    "publication": "",
+    "arxiv": "2612.32690",
+    "doi": "",
+    "url": "https://inspirehep.net/literature/3246352",
+    "type": "article"
+  },
+  {
     "title": "Residues on Permanent Pinches: Finite Integrals and Leading Divergences",
     "authors": [
       "Corradini, Dimitri",
@@ -10,8 +23,7 @@ const papers = [
     "publication": "",
     "arxiv": "2609.02300",
     "doi": "",
-    "citations": 0,
-    "url": "https://arxiv.org/abs/2609.02300",
+    "url": "https://inspirehep.net/literature/3198985",
     "type": "article"
   },
   {
@@ -25,62 +37,10 @@ const papers = [
       "Shun-Qing Zhang"
     ],
     "year": 2026,
-    "publication": "",
+    "publication": "JHEP 11 (2026) 093",
     "arxiv": "2605.28926",
-    "doi": "",
-    "citations": 5,
+    "doi": "10.1007/JHEP11(2026)093",
     "url": "https://inspirehep.net/literature/3162436",
-    "type": "article"
-  },
-  {
-    "title": "Geometric Landau analysis and symbol bootstrap",
-    "authors": [
-      "Chicherin, Dmitry",
-      "Henn, Johannes",
-      "Mazzucchelli, Elia",
-      "Trnka, Jaroslav",
-      "Yang, Qinglin",
-      "Shun-Qing Zhang"
-    ],
-    "year": 2026,
-    "publication": "JHEP 02 083",
-    "arxiv": "2508.05443",
-    "doi": "10.1007/JHEP02(2026)083",
-    "citations": 13,
-    "url": "https://inspirehep.net/literature/2958317",
-    "type": "article"
-  },
-  {
-    "title": "Three-loop pentagonal Wilson loop with Lagrangian insertion",
-    "authors": [
-      "Chicherin, Dmitry",
-      "Henn, Johannes",
-      "Xu, Yongqun",
-      "Shun-Qing Zhang",
-      "Zhang, Yang"
-    ],
-    "year": 2026,
-    "publication": "Phys. Rev. D (accepted)",
-    "arxiv": "2512.17881",
-    "doi": "10.1103/19y3-r4tj",
-    "citations": 4,
-    "url": "https://link.aps.org/doi/10.1103/19y3-r4tj",
-    "type": "article"
-  },
-  {
-    "title": "Positivity properties of five-point two-loop Wilson loops with Lagrangian insertion",
-    "authors": [
-      "Chicherin, Dmitry",
-      "Henn, Johannes",
-      "Trnka, Jaroslav",
-      "Shun-Qing Zhang"
-    ],
-    "year": 2025,
-    "publication": "JHEP 04 022",
-    "arxiv": "2410.11456",
-    "doi": "10.1007/JHEP04(2025)022",
-    "citations": 23,
-    "url": "https://inspirehep.net/literature/2840305",
     "type": "article"
   },
   {
@@ -97,8 +57,55 @@ const papers = [
     "publication": "Phys. Rev. Lett. 137, 111603 (2026)",
     "arxiv": "2512.17330",
     "doi": "10.1103/bpn4-m92g",
-    "citations": 13,
-    "url": "https://link.aps.org/doi/10.1103/bpn4-m92g",
+    "url": "https://inspirehep.net/literature/3094422",
+    "type": "article"
+  },
+  {
+    "title": "Three-loop pentagonal Wilson loop with Lagrangian insertion",
+    "authors": [
+      "Chicherin, Dmitry",
+      "Henn, Johannes",
+      "Xu, Yongqun",
+      "Shun-Qing Zhang",
+      "Zhang, Yang"
+    ],
+    "year": 2026,
+    "publication": "Phys. Rev. D 114, L081905 (2026)",
+    "arxiv": "2512.17881",
+    "doi": "10.1103/19y3-r4tj",
+    "url": "https://inspirehep.net/literature/3094504",
+    "type": "article"
+  },
+  {
+    "title": "Geometric Landau analysis and symbol bootstrap",
+    "authors": [
+      "Chicherin, Dmitry",
+      "Henn, Johannes",
+      "Mazzucchelli, Elia",
+      "Trnka, Jaroslav",
+      "Yang, Qinglin",
+      "Shun-Qing Zhang"
+    ],
+    "year": 2026,
+    "publication": "JHEP 02 (2026) 083",
+    "arxiv": "2508.05443",
+    "doi": "10.1007/JHEP02(2026)083",
+    "url": "https://inspirehep.net/literature/2958317",
+    "type": "article"
+  },
+  {
+    "title": "Positivity properties of five-point two-loop Wilson loops with Lagrangian insertion",
+    "authors": [
+      "Chicherin, Dmitry",
+      "Henn, Johannes",
+      "Trnka, Jaroslav",
+      "Shun-Qing Zhang"
+    ],
+    "year": 2025,
+    "publication": "JHEP 04 (2025) 022",
+    "arxiv": "2410.11456",
+    "doi": "10.1007/JHEP04(2025)022",
+    "url": "https://inspirehep.net/literature/2840305",
     "type": "article"
   },
   {
@@ -107,10 +114,9 @@ const papers = [
       "Shun-Qing Zhang"
     ],
     "year": 2024,
-    "publication": "Phys.Rev.D 110 025003",
+    "publication": "Phys. Rev. D 110, 025003 (2024)",
     "arxiv": "2404.18900",
     "doi": "10.1103/PhysRevD.110.025003",
-    "citations": 16,
     "url": "https://inspirehep.net/literature/2781662",
     "type": "article"
   },
@@ -121,11 +127,24 @@ const papers = [
       "Shun-Qing Zhang"
     ],
     "year": 2024,
-    "publication": "JHEP 05 142",
+    "publication": "JHEP 05 (2024) 142",
     "arxiv": "2402.17432",
     "doi": "10.1007/JHEP05(2024)142",
-    "citations": 15,
     "url": "https://inspirehep.net/literature/2762136",
+    "type": "article"
+  },
+  {
+    "title": "Integrated negative geometries in ABJM",
+    "authors": [
+      "Henn, Johannes M.",
+      "Lagares, Martín",
+      "Shun-Qing Zhang"
+    ],
+    "year": 2023,
+    "publication": "JHEP 05 (2023) 112",
+    "arxiv": "2303.02996",
+    "doi": "10.1007/JHEP05(2023)112",
+    "url": "https://inspirehep.net/literature/2638719",
     "type": "article"
   },
   {
@@ -137,23 +156,20 @@ const papers = [
     "publication": "",
     "arxiv": "",
     "doi": "",
-    "citations": 0,
     "url": "https://inspirehep.net/literature/2738375",
     "type": "thesis"
   },
   {
-    "title": "Integrated negative geometries in ABJM",
+    "title": "Integrated correlators in N = 4 super Yang-Mills and periods",
     "authors": [
-      "Henn, Johannes M.",
-      "Lagares, Martín",
+      "Wen, Congkao",
       "Shun-Qing Zhang"
     ],
-    "year": 2023,
-    "publication": "JHEP 05 112",
-    "arxiv": "2303.02996",
-    "doi": "10.1007/JHEP05(2023)112",
-    "citations": 23,
-    "url": "https://inspirehep.net/literature/2638719",
+    "year": 2022,
+    "publication": "JHEP 05 (2022) 126",
+    "arxiv": "2203.01890",
+    "doi": "10.1007/JHEP05(2022)126",
+    "url": "https://inspirehep.net/literature/2044966",
     "type": "article"
   },
   {
@@ -165,25 +181,10 @@ const papers = [
       "Shun-Qing Zhang"
     ],
     "year": 2022,
-    "publication": "JHEP 01 141",
+    "publication": "JHEP 01 (2022) 141",
     "arxiv": "2111.03037",
     "doi": "10.1007/JHEP01(2022)141",
-    "citations": 31,
     "url": "https://inspirehep.net/literature/1960625",
-    "type": "article"
-  },
-  {
-    "title": "Integrated correlators in N = 4 super Yang-Mills and periods",
-    "authors": [
-      "Wen, Congkao",
-      "Shun-Qing Zhang"
-    ],
-    "year": 2022,
-    "publication": "JHEP 05 126",
-    "arxiv": "2203.01890",
-    "doi": "10.1007/JHEP05(2022)126",
-    "citations": 32,
-    "url": "https://inspirehep.net/literature/2044966",
     "type": "article"
   },
   {
@@ -193,10 +194,9 @@ const papers = [
       "Shun-Qing Zhang"
     ],
     "year": 2021,
-    "publication": "JHEP 07 125",
+    "publication": "JHEP 07 (2021) 125",
     "arxiv": "2106.03499",
     "doi": "10.1007/JHEP07(2021)125",
-    "citations": 16,
     "url": "https://inspirehep.net/literature/1867320",
     "type": "article"
   },
@@ -207,10 +207,9 @@ const papers = [
       "Shun-Qing Zhang"
     ],
     "year": 2020,
-    "publication": "JHEP 07 098",
+    "publication": "JHEP 07 (2020) 098",
     "arxiv": "2004.02735",
     "doi": "10.1007/JHEP07(2020)098",
-    "citations": 13,
     "url": "https://inspirehep.net/literature/1789826",
     "type": "article"
   },
@@ -223,11 +222,24 @@ const papers = [
       "Shun-Qing Zhang"
     ],
     "year": 2019,
-    "publication": "Phys.Rev.Lett. 122 111604",
+    "publication": "Phys. Rev. Lett. 122, 111604 (2019)",
     "arxiv": "1812.06111",
     "doi": "10.1103/PhysRevLett.122.111604",
-    "citations": 31,
     "url": "https://inspirehep.net/literature/1709386",
+    "type": "article"
+  },
+  {
+    "title": "Infinite Soft Theorems from Gauge Symmetry",
+    "authors": [
+      "Li, Zhi-Zhong",
+      "Lin, Hung-Hwa",
+      "Shun-Qing Zhang"
+    ],
+    "year": 2018,
+    "publication": "Phys. Rev. D 98, 045004 (2018)",
+    "arxiv": "1802.03148",
+    "doi": "10.1103/PhysRevD.98.045004",
+    "url": "https://inspirehep.net/literature/1654370",
     "type": "article"
   },
   {
@@ -239,24 +251,8 @@ const papers = [
     "publication": "",
     "arxiv": "",
     "doi": "10.6342/NTU201704348",
-    "citations": 0,
     "url": "https://inspirehep.net/literature/2908858",
     "type": "thesis"
-  },
-  {
-    "title": "Infinite Soft Theorems from Gauge Symmetry",
-    "authors": [
-      "Li, Zhi-Zhong",
-      "Lin, Hung-Hwa",
-      "Shun-Qing Zhang"
-    ],
-    "year": 2018,
-    "publication": "Phys.Rev.D 98 045004",
-    "arxiv": "1802.03148",
-    "doi": "10.1103/PhysRevD.98.045004",
-    "citations": 72,
-    "url": "https://inspirehep.net/literature/1654370",
-    "type": "article"
   },
   {
     "title": "On the Symmetry Foundation of Double Soft Theorems",
@@ -266,16 +262,16 @@ const papers = [
       "Zhang, Shun-qing"
     ],
     "year": 2017,
-    "publication": "JHEP 12 032",
+    "publication": "JHEP 12 (2017) 032",
     "arxiv": "1710.00480",
     "doi": "10.1007/JHEP12(2017)032",
-    "citations": 13,
     "url": "https://inspirehep.net/literature/1628139",
     "type": "article"
   }
 ];
 
 const selectedTitles = new Set([
+  "Residues on Permanent Pinches: Examples and Applications",
   "Residues on Permanent Pinches: Finite Integrals and Leading Divergences",
   "Geometric Landau analysis and symbol bootstrap",
   "Complete computation of all three-loop five-point massless planar integrals",
